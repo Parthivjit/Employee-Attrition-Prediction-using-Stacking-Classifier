@@ -28,8 +28,7 @@ Each model uses its own threshold, chosen on out-of-fold training predictions.
 - **Main risk factors:** overtime, low income, many previous employers, frequent travel
 - With only 47 leavers in the test set, small differences are not meaningful
 
-![Evaluation](images/evaluation.png)
-![Risk drivers](images/risk_drivers.png)
+
 
 ## Workflow
 
